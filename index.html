@@ -1,0 +1,1417 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <title>Prensa Hidráulica — Projeto Germil</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { margin: 0; padding: 0; font-family: 'Inter', sans-serif; color: #0b2545; }
+    .slide-container {
+      width: 1280px;
+      height: 720px;
+      margin: 0 auto;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+    h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+  </style>
+<style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.slide-container.slide-attributions .attribution-safe-zone {
+  width: 100%;
+  height: 100%;
+  padding: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  overflow: hidden;
+}
+.slide-container.slide-attributions .attribution-safe-zone .slide-title {
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .content-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item {
+  align-items: center;
+  border-bottom: 1px solid #757575;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 90px 1fr;
+  padding: 15px 0;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::before {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::after {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item:last-child {
+  border-bottom: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item .attribution__thumbnail {
+  height: 50px;
+  width: 90px;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__thumbnail .attribution__thumbnail__image {
+  border-radius: 8px;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__raw-url {
+  color: inherit;
+  font-size: 13px;
+  margin: 0;
+  word-break: break-all;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title {
+  color: inherit;
+  font-size: 16px;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title > .attribution__link {
+  color: #4f46e5;
+  text-decoration: none;
+}
+</style><style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.slide-container.slide-attributions .attribution-safe-zone {
+  width: 100%;
+  height: 100%;
+  padding: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  overflow: hidden;
+}
+.slide-container.slide-attributions .attribution-safe-zone .slide-title {
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .content-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item {
+  align-items: center;
+  border-bottom: 1px solid #757575;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 90px 1fr;
+  padding: 15px 0;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::before {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::after {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item:last-child {
+  border-bottom: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item .attribution__thumbnail {
+  height: 50px;
+  width: 90px;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__thumbnail .attribution__thumbnail__image {
+  border-radius: 8px;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__raw-url {
+  color: inherit;
+  font-size: 13px;
+  margin: 0;
+  word-break: break-all;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title {
+  color: inherit;
+  font-size: 16px;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title > .attribution__link {
+  color: #4f46e5;
+  text-decoration: none;
+}
+</style><style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.slide-container.slide-attributions .attribution-safe-zone {
+  width: 100%;
+  height: 100%;
+  padding: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  overflow: hidden;
+}
+.slide-container.slide-attributions .attribution-safe-zone .slide-title {
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .content-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item {
+  align-items: center;
+  border-bottom: 1px solid #757575;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 90px 1fr;
+  padding: 15px 0;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::before {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::after {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item:last-child {
+  border-bottom: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item .attribution__thumbnail {
+  height: 50px;
+  width: 90px;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__thumbnail .attribution__thumbnail__image {
+  border-radius: 8px;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__raw-url {
+  color: inherit;
+  font-size: 13px;
+  margin: 0;
+  word-break: break-all;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title {
+  color: inherit;
+  font-size: 16px;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title > .attribution__link {
+  color: #4f46e5;
+  text-decoration: none;
+}
+</style><style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.slide-container.slide-attributions .attribution-safe-zone {
+  width: 100%;
+  height: 100%;
+  padding: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  overflow: hidden;
+}
+.slide-container.slide-attributions .attribution-safe-zone .slide-title {
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .content-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item {
+  align-items: center;
+  border-bottom: 1px solid #757575;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 90px 1fr;
+  padding: 15px 0;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::before {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::after {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item:last-child {
+  border-bottom: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item .attribution__thumbnail {
+  height: 50px;
+  width: 90px;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__thumbnail .attribution__thumbnail__image {
+  border-radius: 8px;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__raw-url {
+  color: inherit;
+  font-size: 13px;
+  margin: 0;
+  word-break: break-all;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title {
+  color: inherit;
+  font-size: 16px;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title > .attribution__link {
+  color: #4f46e5;
+  text-decoration: none;
+}
+</style><style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.slide-container.slide-attributions .attribution-safe-zone {
+  width: 100%;
+  height: 100%;
+  padding: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  overflow: hidden;
+}
+.slide-container.slide-attributions .attribution-safe-zone .slide-title {
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .content-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item {
+  align-items: center;
+  border-bottom: 1px solid #757575;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 90px 1fr;
+  padding: 15px 0;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::before {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::after {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item:last-child {
+  border-bottom: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item .attribution__thumbnail {
+  height: 50px;
+  width: 90px;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__thumbnail .attribution__thumbnail__image {
+  border-radius: 8px;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__raw-url {
+  color: inherit;
+  font-size: 13px;
+  margin: 0;
+  word-break: break-all;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title {
+  color: inherit;
+  font-size: 16px;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title > .attribution__link {
+  color: #4f46e5;
+  text-decoration: none;
+}
+</style><style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.slide-container.slide-attributions .attribution-safe-zone {
+  width: 100%;
+  height: 100%;
+  padding: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  overflow: hidden;
+}
+.slide-container.slide-attributions .attribution-safe-zone .slide-title {
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .content-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item {
+  align-items: center;
+  border-bottom: 1px solid #757575;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 90px 1fr;
+  padding: 15px 0;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::before {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::after {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item:last-child {
+  border-bottom: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item .attribution__thumbnail {
+  height: 50px;
+  width: 90px;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__thumbnail .attribution__thumbnail__image {
+  border-radius: 8px;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__raw-url {
+  color: inherit;
+  font-size: 13px;
+  margin: 0;
+  word-break: break-all;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title {
+  color: inherit;
+  font-size: 16px;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title > .attribution__link {
+  color: #4f46e5;
+  text-decoration: none;
+}
+</style><style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.slide-container.slide-attributions .attribution-safe-zone {
+  width: 100%;
+  height: 100%;
+  padding: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  overflow: hidden;
+}
+.slide-container.slide-attributions .attribution-safe-zone .slide-title {
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .content-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item {
+  align-items: center;
+  border-bottom: 1px solid #757575;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 90px 1fr;
+  padding: 15px 0;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::before {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::after {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item:last-child {
+  border-bottom: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item .attribution__thumbnail {
+  height: 50px;
+  width: 90px;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__thumbnail .attribution__thumbnail__image {
+  border-radius: 8px;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__raw-url {
+  color: inherit;
+  font-size: 13px;
+  margin: 0;
+  word-break: break-all;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title {
+  color: inherit;
+  font-size: 16px;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title > .attribution__link {
+  color: #4f46e5;
+  text-decoration: none;
+}
+</style><style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>/* The container that fills available space and centers the slide. */
+#slideshow-holder {
+    flex-grow: 1;
+    width: 100%;
+    padding: 0.25rem 1rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* UI controls should not be text-selectable. */
+#nav-controls.select-none,
+#theme-toggle.select-none {
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* The slide canvas, scaled via CSS zoom to fit available space. */
+#slideshow-wrapper {
+    width: 1280px;
+    height: 720px;
+    position: relative;
+    flex-shrink: 0;
+    border-radius: 0.5rem;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    overflow: hidden;
+}
+
+/* Update slide container styles */
+.slide-container {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Make the active slide visible */
+.slide-container.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+</style><script src="https://cdn.tailwindcss.com/3.4.17"></script><script>tailwind.config = {
+  darkMode: 'class',
+  corePlugins: {
+    preflight: false,
+  },
+};
+</script></head>
+<body class="bg-white dark:bg-[#1f1f1f] flex flex-col h-screen transition-colors duration-300 gap-3">
+
+  <!-- SLIDE 1: CAPA (ESCURO / IDENTIDADE VISUAL DA CAPA) -->
+  
+
+  <!-- SLIDE 2: O PROTÓTIPO DE SERINGAS EM LOOP (DIAGRAMA TÉCNICO AZUL) -->
+  
+
+  <!-- SLIDE 3: PESSOA 1 — CONTEXTO E PROBLEMA (LISTA ESTRUTURADA + DESTAQUE AZUL MARINHO) -->
+  
+
+  <!-- SLIDE 4: PESSOA 2 — OPERAÇÃO E APROVEITAMENTO (SPLIT IMAGEM + CONTEÚDO) -->
+  
+
+  <!-- SLIDE 5: PESSOA 3 — ESTRUTURA, SEGURANÇA E ORÇAMENTO (SPLIT INVERTIDO + BIG NUMBER) -->
+  
+
+  <!-- SLIDE 6: PESSOA 4 — IMPLEMENTAÇÃO E RESULTADOS (CARD GRID 2x2 EM TONS DE AZUL) -->
+  
+
+  <!-- SLIDE 7: ENCERRAMENTO (ESCURO / IDENTIDADE VISUAL DA CAPA) -->
+  
+
+<div id="nav-controls" class="select-none flex-shrink-0 w-full flex items-center justify-between py-2 px-8">
+    <div class="inline-flex items-center h-9 bg-[#FAF9F9] dark:bg-gray-800 rounded-[48px] p-1 gap-3 overflow-hidden">
+        <button id="prev-slide" class="flex items-center justify-center h-8 w-8 text-black dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed border-none bg-transparent p-0 leading-[0] cursor-pointer transition-colors overflow-hidden">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path></svg>
+        </button>
+        <span id="slide-counter" data-format="compact" class="font-normal text-black dark:text-gray-200 tabular-nums select-none" style="font-size:15px;line-height:20px;"></span>
+        <button id="next-slide" class="flex items-center justify-center h-8 w-8 text-black dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed border-none bg-transparent p-0 leading-[0] cursor-pointer transition-colors overflow-hidden">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+        </button>
+    </div>
+    <button id="theme-toggle" class="select-none bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm p-2 rounded-full shadow-md text-gray-700 dark:text-gray-300 hover:text-black dark:hover:text-white transition-all duration-300 z-20 border-none leading-[0] cursor-pointer">
+        <svg id="theme-toggle-dark-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+        <svg id="theme-toggle-light-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 -960 960 960"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"></path></svg>
+    </button>
+</div>
+
+<div id="slideshow-holder"><div id="slideshow-wrapper"><div class="slide-container" id="slide1" style="width:1280px;height:720px;margin:0 auto;padding:56px 72px;box-sizing:border-box;overflow:hidden;background:linear-gradient(135deg, #061830 0%, #0b2c59 55%, #005b9f 100%);display:flex;align-items:center;justify-content:space-between;gap:48px;">
+    <div style="flex:1 1 55%;display:flex;flex-direction:column;justify-content:center;">
+      <p contenteditable="true" style="font-size:15px;font-weight:700;letter-spacing:0.14em;color:#38bdf8;margin:0 0 18px 0;">
+        PROJETO • GERMIL
+      </p>
+      <h1 contenteditable="true" style="font-size:66px;font-weight:700;color:#ffffff;line-height:1.05;margin:0 0 16px 0;">
+        PRENSA HIDRÁULICA
+      </h1>
+      <p contenteditable="true" style="font-size:28px;font-weight:500;color:#bae6fd;margin:0 0 28px 0;">
+        Para desmontagem
+      </p>
+      <div style="width:72px;height:4px;background:#0ea5e9;margin:0 0 24px 0;"></div>
+      <p contenteditable="true" style="font-size:18px;color:#e0f2fe;margin:0 0 16px 0;">
+        Protótipo com seringas • Princípio de Pascal
+      </p>
+      <p contenteditable="true" style="font-size:18px;font-weight:500;color:#7dd3fc;margin:0;">
+        Integrantes: Heitor • João Mendes • Welliton • Gustavo • Yuri
+      </p>
+    </div>
+    <div style="flex:1 1 42%;display:flex;align-items:center;justify-content:center;">
+      <svg width="440" height="440" viewBox="0 0 440 440">
+        <circle cx="220" cy="220" r="190" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="10 8" opacity="0.45"></circle>
+        <circle cx="220" cy="220" r="145" fill="none" stroke="#7dd3fc" stroke-width="1.5" opacity="0.3"></circle>
+        <rect x="85" y="135" width="270" height="22" rx="4" fill="#d97706"></rect>
+        <rect x="105" y="157" width="24" height="190" fill="#b45309"></rect>
+        <rect x="311" y="157" width="24" height="190" fill="#b45309"></rect>
+        <rect x="75" y="347" width="290" height="24" rx="4" fill="#d97706"></rect>
+        <rect x="145" y="210" width="38" height="105" rx="4" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2.5"></rect>
+        <rect x="148" y="255" width="32" height="57" fill="#0ea5e9"></rect>
+        <rect x="159" y="170" width="10" height="85" fill="#bae6fd"></rect>
+        <rect x="148" y="164" width="32" height="8" rx="2" fill="#ffffff"></rect>
+        <rect x="242" y="180" width="54" height="135" rx="6" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2.5"></rect>
+        <rect x="245" y="245" width="48" height="67" fill="#0284c7"></rect>
+        <rect x="263" y="130" width="12" height="115" fill="#bae6fd"></rect>
+        <rect x="248" y="122" width="42" height="10" rx="2" fill="#ffffff"></rect>
+        <path d="M 164 315 L 164 335 L 269 335 L 269 315" fill="none" stroke="#38bdf8" stroke-width="8" stroke-linejoin="round"></path>
+      </svg>
+    </div>
+  </div><div class="slide-container" id="slide2" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f4f8fc;display:flex;flex-direction:column;justify-content:space-between;">
+    <div>
+      <p contenteditable="true" style="font-size:14px;font-weight:700;letter-spacing:0.1em;color:#0284c7;margin:0 0 8px 0;">
+        PRINCÍPIO DE PASCAL
+      </p>
+      <h2 contenteditable="true" style="font-size:36px;font-weight:700;color:#0b2545;margin:0;">
+        O protótipo de seringas, em loop
+      </h2>
+    </div>
+
+    <div style="display:flex;align-items:center;justify-content:center;background:#ffffff;border:1px solid #dbeafe;border-radius:16px;padding:24px;">
+      <svg width="920" height="270" viewBox="0 0 920 270">
+        <!-- Estrutura principal em azul marinho técnico -->
+        <path d="M 330 220 L 330 35 L 770 35 L 770 220" fill="none" stroke="#0b2545" stroke-width="22" stroke-linejoin="miter"></path>
+        <rect x="290" y="215" width="520" height="24" fill="#0b2545"></rect>
+        
+        <!-- Seringa 1 (entrada) -->
+        <rect x="135" y="65" width="125" height="44" fill="#f0f9ff" stroke="#0b2545" stroke-width="3"></rect>
+        <!-- Líquido na Seringa 1 (diminui quando o êmbolo avança) -->
+        <rect x="187" y="67" width="71" height="40" fill="#38bdf8" opacity="0.85">
+          <animate attributeName="x" values="187;242;242;187;187" keyTimes="0;0.35;0.65;0.9;1" dur="4s" repeatCount="indefinite"></animate>
+          <animate attributeName="width" values="71;16;16;71;71" keyTimes="0;0.35;0.65;0.9;1" dur="4s" repeatCount="indefinite"></animate>
+        </rect>
+        <!-- Conjunto móvel do êmbolo da Seringa 1 -->
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0 0; 55 0; 55 0; 0 0; 0 0" keyTimes="0;0.35;0.65;0.9;1" dur="4s" repeatCount="indefinite"></animateTransform>
+          <rect x="105" y="65" width="30" height="44" fill="#0284c7"></rect>
+          <rect x="135" y="81" width="42" height="12" fill="#94a3b8" stroke="#0b2545" stroke-width="2"></rect>
+          <rect x="175" y="56" width="12" height="62" fill="#0ea5e9" stroke="#0b2545" stroke-width="2"></rect>
+        </g>
+
+        <!-- Tubo hidráulico contínuo conectando as duas seringas -->
+        <polyline points="260,87 395,87 395,62 525,62" fill="none" stroke="#0284c7" stroke-width="9" stroke-linejoin="round"></polyline>
+        <!-- Fluxo de líquido animado dentro do tubo -->
+        <polyline points="260,87 395,87 395,62 525,62" fill="none" stroke="#7dd3fc" stroke-width="4" stroke-dasharray="14 14" stroke-linejoin="round">
+          <animate attributeName="stroke-dashoffset" values="28;-28;-28;28;28" keyTimes="0;0.35;0.65;0.9;1" dur="4s" repeatCount="indefinite"></animate>
+        </polyline>
+        <circle cx="260" cy="87" r="7" fill="#38bdf8" stroke="#0b2545" stroke-width="2"></circle>
+        <circle cx="395" cy="87" r="7" fill="#38bdf8" stroke="#0b2545" stroke-width="2"></circle>
+        <circle cx="395" cy="62" r="7" fill="#38bdf8" stroke="#0b2545" stroke-width="2"></circle>
+
+        <!-- Seringa 2 (prensa) -->
+        <rect x="525" y="46" width="56" height="62" fill="#f0f9ff" stroke="#0b2545" stroke-width="3"></rect>
+        <!-- Líquido entrando na Seringa 2 -->
+        <rect x="527" y="48" width="52" height="14" fill="#38bdf8" opacity="0.85">
+          <animate attributeName="height" values="14;48;48;14;14" keyTimes="0;0.35;0.65;0.9;1" dur="4s" repeatCount="indefinite"></animate>
+        </rect>
+        <!-- Êmbolo / prensa da Seringa 2 descendo -->
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0 0; 0 34; 0 34; 0 0; 0 0" keyTimes="0;0.35;0.65;0.9;1" dur="4s" repeatCount="indefinite"></animateTransform>
+          <rect x="527" y="62" width="52" height="10" fill="#0284c7" stroke="#0b2545" stroke-width="2"></rect>
+          <rect x="547" y="72" width="12" height="36" fill="#94a3b8" stroke="#0b2545" stroke-width="2"></rect>
+          <rect x="518" y="108" width="70" height="13" fill="#0ea5e9" stroke="#0b2545" stroke-width="2"></rect>
+        </g>
+
+        <!-- Base e peça prensada -->
+        <rect x="465" y="182" width="176" height="33" fill="#64748b" stroke="#0b2545" stroke-width="2.5"></rect>
+        <ellipse cx="553" cy="182" rx="42" ry="18" fill="#475569" stroke="#0b2545" stroke-width="2.5"></ellipse>
+        <!-- Pino sendo pressionado para baixo -->
+        <rect x="536" y="122" width="34" height="66" fill="#94a3b8" stroke="#0b2545" stroke-width="2.5">
+          <animate attributeName="y" values="122;142;142;122;122" keyTimes="0;0.35;0.65;0.9;1" dur="4s" repeatCount="indefinite"></animate>
+        </rect>
+      </svg>
+    </div>
+
+    <div style="display:flex;gap:20px;align-items:center;">
+      <div style="flex:1 1 0;background:#ffffff;border:1px solid #dbeafe;border-radius:12px;padding:20px;">
+        <h3 contenteditable="true" style="font-size:18px;font-weight:700;color:#0284c7;margin:0 0 6px 0;">
+          1. Aperta
+        </h3>
+        <p contenteditable="true" style="font-size:18px;color:#1e3a5f;margin:0;">
+          Seringa 1 é pressionada.
+        </p>
+      </div>
+      <div style="flex:1 1 0;background:#ffffff;border:1px solid #dbeafe;border-radius:12px;padding:20px;">
+        <h3 contenteditable="true" style="font-size:18px;font-weight:700;color:#0284c7;margin:0 0 6px 0;">
+          2. Líquido passa
+        </h3>
+        <p contenteditable="true" style="font-size:18px;color:#1e3a5f;margin:0;">
+          Força viaja pelo tubo.
+        </p>
+      </div>
+      <div style="flex:1 1 0;background:#ffffff;border:1px solid #dbeafe;border-radius:12px;padding:20px;">
+        <h3 contenteditable="true" style="font-size:18px;font-weight:700;color:#0284c7;margin:0 0 6px 0;">
+          3. Prensa e remove
+        </h3>
+        <p contenteditable="true" style="font-size:18px;color:#1e3a5f;margin:0;">
+          Seringa 2 empurra a peça.
+        </p>
+      </div>
+      <div style="flex:1 1 0;background:#ffffff;border:1px solid #dbeafe;border-radius:12px;padding:20px;">
+        <h3 contenteditable="true" style="font-size:18px;font-weight:700;color:#0284c7;margin:0 0 6px 0;">
+          4. Retorna e repete
+        </h3>
+        <p contenteditable="true" style="font-size:18px;color:#1e3a5f;margin:0;">
+          Ciclo recomeça em loop.
+        </p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide3" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;justify-content:space-between;">
+    <div>
+      <p contenteditable="true" style="font-size:14px;font-weight:700;letter-spacing:0.1em;color:#0284c7;margin:0 0 8px 0;">
+        PESSOA 1 • CONTEXTO
+      </p>
+      <h2 contenteditable="true" style="font-size:36px;font-weight:700;color:#0b2545;margin:0;">
+        Sem prensa própria, a desmontagem trava
+      </h2>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:20px;">
+      <div style="display:flex;align-items:baseline;border-top:1px solid #dbeafe;padding:18px 0 0 0;">
+        <h3 contenteditable="true" style="width:260px;font-size:20px;font-weight:700;color:#0284c7;margin:0;">
+          Tema
+        </h3>
+        <p contenteditable="true" style="flex:1;font-size:20px;color:#0b2545;margin:0;">
+          Prensa hidráulica dedicada à desmontagem de componentes na Germil.
+        </p>
+      </div>
+      <div style="display:flex;align-items:baseline;border-top:1px solid #dbeafe;padding:18px 0 0 0;">
+        <h3 contenteditable="true" style="width:260px;font-size:20px;font-weight:700;color:#0284c7;margin:0;">
+          Problema atual
+        </h3>
+        <p contenteditable="true" style="flex:1;font-size:20px;color:#0b2545;margin:0;">
+          Baixa eficiência, maior tempo de execução e dependência de serviços externos.
+        </p>
+      </div>
+      <div style="display:flex;align-items:baseline;border-top:1px solid #dbeafe;padding:18px 0 0 0;">
+        <h3 contenteditable="true" style="width:260px;font-size:20px;font-weight:700;color:#0284c7;margin:0;">
+          Proposta
+        </h3>
+        <p contenteditable="true" style="flex:1;font-size:20px;color:#0b2545;margin:0;">
+          Solução hidráulica própria com organização, produtividade e segurança.
+        </p>
+      </div>
+    </div>
+
+    <div style="background:#0b2545;border-radius:14px;padding:24px 32px;">
+      <p contenteditable="true" style="font-size:20px;font-weight:500;color:#f0f9ff;margin:0;">
+        “Nosso tema é uma prensa hidráulica de desmontagem para a Germil: organização, produtividade e segurança sem depender de serviços externos.”
+      </p>
+    </div>
+  </div><div class="slide-container" id="slide4" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f4f8fc;display:flex;flex-direction:column;justify-content:space-between;">
+    <div>
+      <p contenteditable="true" style="font-size:14px;font-weight:700;letter-spacing:0.1em;color:#0284c7;margin:0 0 8px 0;">
+        PESSOA 2 • FUNCIONAMENTO
+      </p>
+      <h2 contenteditable="true" style="font-size:36px;font-weight:700;color:#0b2545;margin:0;">
+        A bomba dá vazão, o cilindro vira força
+      </h2>
+    </div>
+
+    <div style="display:flex;gap:40px;align-items:center;flex-grow:1;margin:20px 0 0 0;">
+      <div style="flex:0 0 42%;height:460px;background:#ffffff;border:1px solid #dbeafe;border-radius:16px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;">
+        <p contenteditable="true" style="font-size:15px;font-weight:700;color:#0284c7;margin:0;text-align:center;">
+          MULTIPLICAÇÃO DE FORÇA HIDRÁULICA
+        </p>
+        <svg width="100%" height="320" viewBox="0 0 420 320">
+          <!-- Estrutura da prensa -->
+          <rect x="40" y="275" width="340" height="20" rx="4" fill="#0b2545"></rect>
+          <rect x="65" y="45" width="18" height="230" fill="#0b2545"></rect>
+          <rect x="337" y="45" width="18" height="230" fill="#0b2545"></rect>
+          <rect x="55" y="30" width="310" height="22" rx="4" fill="#0b2545"></rect>
+
+          <!-- Bomba / Pistão menor (esquerda) -->
+          <rect x="105" y="135" width="54" height="105" rx="4" fill="#f0f9ff" stroke="#0b2545" stroke-width="2.5"></rect>
+          <rect x="108" y="185" width="48" height="52" fill="#38bdf8"></rect>
+          <rect x="125" y="95" width="14" height="90" fill="#94a3b8" stroke="#0b2545" stroke-width="2"></rect>
+          <rect x="108" y="88" width="48" height="10" rx="2" fill="#0284c7" stroke="#0b2545" stroke-width="2"></rect>
+          <!-- Seta de entrada (Força menor) -->
+          <path d="M 132 58 L 132 80 M 124 72 L 132 81 L 140 72" fill="none" stroke="#0284c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+
+          <!-- Tubo de conexão -->
+          <path d="M 132 240 L 132 258 L 265 258 L 265 230" fill="none" stroke="#0284c7" stroke-width="10" stroke-linejoin="round"></path>
+
+          <!-- Cilindro maior (direita) -->
+          <rect x="215" y="52" width="100" height="125" rx="6" fill="#f0f9ff" stroke="#0b2545" stroke-width="2.5"></rect>
+          <rect x="218" y="55" width="94" height="65" fill="#0284c7"></rect>
+          <rect x="218" y="120" width="94" height="12" fill="#0b2545"></rect>
+          <rect x="255" y="132" width="20" height="55" fill="#94a3b8" stroke="#0b2545" stroke-width="2"></rect>
+          <!-- Seta de saída (Força maior) -->
+          <path d="M 265 194 L 265 216 M 255 206 L 265 217 L 275 206" fill="none" stroke="#005b9f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+
+          <!-- Rolamento / Eixo sendo extraído -->
+          <rect x="230" y="222" width="70" height="24" rx="3" fill="#64748b" stroke="#0b2545" stroke-width="2"></rect>
+          <circle cx="244" cy="234" r="6" fill="#e2e8f0"></circle>
+          <circle cx="286" cy="234" r="6" fill="#e2e8f0"></circle>
+          <rect x="215" y="246" width="100" height="29" fill="#334155" stroke="#0b2545" stroke-width="2"></rect>
+        </svg>
+        <div style="display:flex;justify-content:space-around;border-top:1px solid #dbeafe;padding-top:10px;">
+          <p contenteditable="true" style="font-size:15px;font-weight:600;color:#0284c7;margin:0;">
+            1. Bomba: gera vazão
+          </p>
+          <p contenteditable="true" style="font-size:15px;font-weight:600;color:#005b9f;margin:0;">
+            2. Cilindro: multiplica força
+          </p>
+        </div>
+      </div>
+
+      <div style="flex:1;display:flex;flex-direction:column;gap:14px;">
+        <div style="background:#ffffff;border:1px solid #dbeafe;border-radius:12px;padding:16px 22px;">
+          <h3 contenteditable="true" style="font-size:18px;font-weight:700;color:#0284c7;margin:0 0 4px 0;">
+            Aproveitamento de peças
+          </h3>
+          <p contenteditable="true" style="font-size:18px;color:#1e3a5f;margin:0;">
+            Inspeção de cilindro e bombas existentes na Germil.
+          </p>
+        </div>
+
+        <div style="background:#ffffff;border:1px solid #dbeafe;border-radius:12px;padding:16px 22px;">
+          <h3 contenteditable="true" style="font-size:18px;font-weight:700;color:#0284c7;margin:0 0 4px 0;">
+            Princípio de operação
+          </h3>
+          <p contenteditable="true" style="font-size:18px;color:#1e3a5f;margin:0;">
+            Pressão do fluido convertida em movimento linear controlado.
+          </p>
+        </div>
+
+        <div style="background:#ffffff;border:1px solid #dbeafe;border-radius:12px;padding:16px 22px;">
+          <h3 contenteditable="true" style="font-size:18px;font-weight:700;color:#0284c7;margin:0 0 4px 0;">
+            Aplicação direta
+          </h3>
+          <p contenteditable="true" style="font-size:18px;color:#1e3a5f;margin:0;">
+            Remoção precisa de eixos, buchas e rolamentos.
+          </p>
+        </div>
+
+        <div style="background:#005b9f;border-radius:12px;padding:16px 22px;">
+          <p contenteditable="true" style="font-size:18px;font-weight:500;color:#ffffff;margin:0;">
+            “Aproveitamos cilindro e bombas da Germil para remover eixos, buchas e rolamentos.”
+          </p>
+        </div>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide5" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;gap:48px;align-items:center;">
+    <div style="flex:1 1 56%;display:flex;flex-direction:column;justify-content:space-between;height:100%;">
+      <div>
+        <p contenteditable="true" style="font-size:14px;font-weight:700;letter-spacing:0.1em;color:#0284c7;margin:0 0 8px 0;">
+          PESSOA 3 • ENGENHARIA E SEGURANÇA
+        </p>
+        <h2 contenteditable="true" style="font-size:36px;font-weight:700;color:#0b2545;margin:0;">
+          Estrutura forte, trabalho seguro
+        </h2>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:16px;">
+        <div style="border-top:1px solid #dbeafe;padding:14px 0 0 0;">
+          <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#0284c7;margin:0 0 4px 0;">
+            Construção e sistemas
+          </h3>
+          <p contenteditable="true" style="font-size:18px;color:#1e3a5f;margin:0;">
+            Estrutura metálica resistente, controle hidráulico e proteções.
+          </p>
+        </div>
+
+        <div style="border-top:1px solid #dbeafe;padding:14px 0 0 0;">
+          <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#0284c7;margin:0 0 4px 0;">
+            Segurança — NR-12
+          </h3>
+          <p contenteditable="true" style="font-size:18px;color:#1e3a5f;margin:0;">
+            Análise de riscos contra esmagamento, projeção e vazamentos.
+          </p>
+        </div>
+      </div>
+
+      <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:14px;padding:20px 28px;">
+        <p contenteditable="true" style="font-size:54px;font-weight:700;color:#005b9f;line-height:1.05;margin:0 0 6px 0;">
+          R$ 50 mil
+        </p>
+        <p contenteditable="true" style="font-size:16px;color:#1e3a5f;margin:0;">
+          Teto do orçamento: projeto, componentes, fabricação, instalação e validação
+        </p>
+      </div>
+
+      <div style="background:#0b2545;border-radius:12px;padding:18px 24px;">
+        <p contenteditable="true" style="font-size:18px;color:#f0f9ff;margin:0;">
+          “Estrutura metálica resistente e adequação à NR-12 dentro do teto de 50 mil reais.”
+        </p>
+      </div>
+    </div>
+
+    <div style="flex:0 0 40%;height:624px;border-radius:16px;background:#f4f8fc;border:1px solid #dbeafe;padding:28px;display:flex;flex-direction:column;justify-content:space-between;">
+      <p contenteditable="true" style="font-size:15px;font-weight:700;letter-spacing:0.08em;color:#0284c7;margin:0;text-align:center;">
+        ESTRUTURA METÁLICA E PROTEÇÃO NR-12
+      </p>
+      <svg width="100%" height="440" viewBox="0 0 380 440">
+        <!-- Base reforçada -->
+        <rect x="45" y="385" width="290" height="26" rx="4" fill="#0b2545"></rect>
+        <rect x="65" y="365" width="250" height="20" fill="#1e3a5f"></rect>
+        <!-- Colunas laterais em aço -->
+        <rect x="80" y="55" width="24" height="310" fill="#0b2545"></rect>
+        <rect x="276" y="55" width="24" height="310" fill="#0b2545"></rect>
+        <!-- Travessa superior -->
+        <rect x="65" y="35" width="250" height="26" rx="4" fill="#0b2545"></rect>
+        <!-- Cilindro hidráulico central -->
+        <rect x="155" y="61" width="70" height="115" rx="6" fill="#0284c7" stroke="#0b2545" stroke-width="3"></rect>
+        <rect x="176" y="176" width="28" height="58" fill="#94a3b8" stroke="#0b2545" stroke-width="2.5"></rect>
+        <rect x="152" y="234" width="76" height="16" rx="3" fill="#0ea5e9" stroke="#0b2545" stroke-width="2.5"></rect>
+        <!-- Manômetro de pressão -->
+        <line x1="225" y1="95" x2="252" y2="95" stroke="#0b2545" stroke-width="4"></line>
+        <circle cx="252" cy="78" r="20" fill="#ffffff" stroke="#0b2545" stroke-width="3"></circle>
+        <line x1="252" y1="78" x2="262" y2="68" stroke="#0284c7" stroke-width="3" stroke-linecap="round"></line>
+        <!-- Grade de proteção NR-12 (zona de prensagem) -->
+        <rect x="108" y="220" width="164" height="115" rx="6" fill="#38bdf8" fill-opacity="0.14" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="8 5"></rect>
+        <line x1="140" y1="220" x2="140" y2="335" stroke="#0284c7" stroke-width="1.5" opacity="0.45"></line>
+        <line x1="173" y1="220" x2="173" y2="335" stroke="#0284c7" stroke-width="1.5" opacity="0.45"></line>
+        <line x1="207" y1="220" x2="207" y2="335" stroke="#0284c7" stroke-width="1.5" opacity="0.45"></line>
+        <line x1="240" y1="220" x2="240" y2="335" stroke="#0284c7" stroke-width="1.5" opacity="0.45"></line>
+        <!-- Mesa de apoio e peça -->
+        <rect x="104" y="335" width="172" height="18" rx="3" fill="#334155" stroke="#0b2545" stroke-width="2"></rect>
+        <rect x="150" y="295" width="80" height="40" rx="4" fill="#64748b" stroke="#0b2545" stroke-width="2"></rect>
+        <circle cx="190" cy="315" r="12" fill="#e2e8f0" stroke="#0b2545" stroke-width="2"></circle>
+      </svg>
+      <div style="display:flex;justify-content:space-around;border-top:1px solid #dbeafe;padding-top:12px;">
+        <p contenteditable="true" style="font-size:15px;font-weight:600;color:#0b2545;margin:0;">
+          • Estrutura em aço
+        </p>
+        <p contenteditable="true" style="font-size:15px;font-weight:600;color:#0284c7;margin:0;">
+          • Zona fechada NR-12
+        </p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide6" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f4f8fc;display:flex;flex-direction:column;justify-content:space-between;">
+    <div>
+      <p contenteditable="true" style="font-size:14px;font-weight:700;letter-spacing:0.1em;color:#0284c7;margin:0 0 8px 0;">
+        PESSOA 4 • OPERAÇÃO INTERNA
+      </p>
+      <h2 contenteditable="true" style="font-size:36px;font-weight:700;color:#0b2545;margin:0;">
+        Desmontar dentro de casa, com teste e treino
+      </h2>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:20px;">
+      <div style="display:flex;gap:20px;align-items:center;">
+        <div style="flex:1 1 0;background:#ffffff;border:1px solid #dbeafe;border-radius:14px;padding:24px 28px;">
+          <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#005b9f;margin:0 0 8px 0;">
+            Mais capacidade interna
+          </h3>
+          <p contenteditable="true" style="font-size:18px;color:#1e3a5f;margin:0;">
+            Autonomia na Germil sem depender de terceiros.
+          </p>
+        </div>
+
+        <div style="flex:1 1 0;background:#e0f2fe;border:1px solid #bae6fd;border-radius:14px;padding:24px 28px;">
+          <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#005b9f;margin:0 0 8px 0;">
+            Menos tempo, mais padrão
+          </h3>
+          <p contenteditable="true" style="font-size:18px;color:#0b2545;margin:0;">
+            Processos padronizados com preparo ágil e seguro.
+          </p>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:20px;align-items:center;">
+        <div style="flex:1 1 0;background:#e0f2fe;border:1px solid #bae6fd;border-radius:14px;padding:24px 28px;">
+          <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#005b9f;margin:0 0 8px 0;">
+            Validação e treinamento
+          </h3>
+          <p contenteditable="true" style="font-size:18px;color:#0b2545;margin:0;">
+            Testes de carga e capacitação técnica dos operadores.
+          </p>
+        </div>
+
+        <div style="flex:1 1 0;background:#ffffff;border:1px solid #dbeafe;border-radius:14px;padding:24px 28px;">
+          <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#005b9f;margin:0 0 8px 0;">
+            Definições finais
+          </h3>
+          <p contenteditable="true" style="font-size:18px;color:#1e3a5f;margin:0;">
+            Força e curso definidos pelo levantamento real.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#0b2545;border-radius:14px;padding:22px 32px;">
+      <p contenteditable="true" style="font-size:19px;color:#f0f9ff;margin:0;">
+        “Com a prensa, a Germil desmonta internamente em menos tempo, com equipe treinada e especificações validadas.”
+      </p>
+    </div>
+  </div><div class="slide-container" id="slide7" style="width:1280px;height:720px;margin:0 auto;padding:64px;box-sizing:border-box;overflow:hidden;background:linear-gradient(135deg, #061830 0%, #0b2c59 55%, #005b9f 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+    <p contenteditable="true" style="font-size:15px;font-weight:700;letter-spacing:0.14em;color:#38bdf8;margin:0 0 20px 0;">
+      PROJETO • GERMIL
+    </p>
+    <h2 contenteditable="true" style="font-size:48px;font-weight:700;color:#ffffff;line-height:1.2;max-width:860px;margin:0 0 28px 0;">
+      Recursos que a Germil já tem, numa solução eficiente, segura e viável.
+    </h2>
+    <div style="width:72px;height:4px;background:#0ea5e9;margin:0;"></div>
+  </div></div></div><script>/**
+ * Fetches an image blob using a method that attempts to bypass CORS issues
+ * by adding 'alr=yes' to the URL and following redirects.
+ * @param {string} urlString
+ * @return {!Promise<!Blob>}
+ */
+async function fetchFifeImageBlobUsingAlr(urlString) {
+  if (urlString.startsWith('blob:') || urlString.startsWith('data:')) {
+    throw new Error('Input URL is already a blob or data URL.');
+  }
+  let url = new URL(urlString, window.location.href);
+  url.searchParams.set('alr', 'yes');
+  for (let i = 0; i < 5; i++) {
+    const response = await fetch(url.toString(), {credentials: 'include'});
+    if (!response.ok) {
+      throw new Error(`Fetch received not OK response: ${response.status}`);
+    }
+    if (!response.headers.get('content-type')?.startsWith('text/plain')) {
+      const blob = await response.blob();
+      if (blob.size > 0 && blob.type.startsWith('image/')) {
+        return blob;
+      }
+      throw new Error('Fetched blob is not a valid image.');
+    }
+    url = new URL(await response.text());
+  }
+  throw new Error('Exceeded maximum number of redirects.');
+}
+
+/**
+ * Updates image sources using ALR.
+ * @return {!Promise<void>}
+ */
+async function updateImageSourcesUsingAlr() {
+  // Use Promise.all to handle all updates concurrently for better performance.
+  await Promise.all(
+      Array.from(document.querySelectorAll('img'), async (img) => {
+        // Only proceed if the img tag has a valid 'src' attribute with a
+        // googleusercontent URL.
+        if (img.src && img.src.includes('googleusercontent')) {
+          try {
+            const blob = await fetchFifeImageBlobUsingAlr(img.src);
+            // Create a new URL from the Blob and set it as the image's source.
+            img.src = URL.createObjectURL(blob);
+          } catch (error) {
+            // Do nothing.
+          }
+        }
+      }));
+}
+
+/**
+ * Updates background images using ALR.
+ * @return {!Promise<void>}
+ */
+async function updateBackgroundImagesUsingAlr() {
+  // Find all elements with a googleusercontent background image.
+  const elementsToProcess =
+      document.querySelectorAll('[style*="googleusercontent"]');
+  const urlRegex = /url\((['"]?)(https?:\/\/.*?googleusercontent.*?)\1\)/;
+
+  await Promise.all(Array.from(elementsToProcess, async (element) => {
+    const backgroundImage = element.style.backgroundImage;
+    const match = backgroundImage.match(urlRegex);
+
+    if (match && match[2]) {
+      const originalUrl = match[2];
+      try {
+        const blob = await fetchFifeImageBlobUsingAlr(originalUrl);
+        const blobUrl = URL.createObjectURL(blob);
+
+        // Directly update the element's style property.
+        element.style.backgroundImage =
+            backgroundImage.replace(originalUrl, blobUrl);
+      } catch (error) {
+        // Do nothing.
+      }
+    }
+  }));
+}
+
+// --- SLIDESHOW LOGIC ---
+/**
+ * Initializes the slideshow UI logic.
+ */
+function initializeSlideshowUi() {
+  const slides = document.querySelectorAll('.slide-container');
+  const prevButton = document.getElementById('prev-slide');
+  const nextButton = document.getElementById('next-slide');
+  const slideCounter = document.getElementById('slide-counter');
+  let currentSlide = 0;
+
+  function updateUi() {
+    slides.forEach((slide, index) => {
+      slide.classList.toggle('active', index === currentSlide);
+    });
+    prevButton.disabled = currentSlide === 0;
+    nextButton.disabled = currentSlide === slides.length - 1;
+    slideCounter.textContent = slideCounter.dataset.format === 'compact'
+        ? `${currentSlide + 1} of ${slides.length}`
+        : `Slide ${currentSlide + 1} of ${slides.length}`;
+  }
+
+  function showNextSlide() {
+    if (currentSlide < slides.length - 1) {
+      currentSlide++;
+      updateUi();
+    }
+  }
+
+  function showPrevSlide() {
+    if (currentSlide > 0) {
+      currentSlide--;
+      updateUi();
+    }
+  }
+
+  nextButton.addEventListener('click', showNextSlide);
+  prevButton.addEventListener('click', showPrevSlide);
+  document.addEventListener('keydown', (e) => {
+    // Don't intercept arrow keys when the user is editing text.
+    const el = e.target;
+    if (el.isContentEditable || el.tagName === 'INPUT' ||
+        el.tagName === 'TEXTAREA') {
+      return;
+    }
+    if (e.key === 'ArrowRight') {
+      showNextSlide();
+    } else if (e.key === 'ArrowLeft') {
+      showPrevSlide();
+    }
+  });
+
+  const themeToggleBtn = document.getElementById('theme-toggle');
+  const darkIcon = document.getElementById('theme-toggle-dark-icon');
+  const lightIcon = document.getElementById('theme-toggle-light-icon');
+  const htmlEl = document.documentElement;
+
+  function setTheme(isDark) {
+    htmlEl.classList.toggle('dark', isDark);
+    darkIcon.classList.toggle('hidden', isDark);
+    lightIcon.classList.toggle('hidden', !isDark);
+    localStorage.setItem('color-theme', isDark ? 'dark' : 'light');
+  }
+  const isDarkMode = localStorage.getItem('color-theme') === 'dark' ||
+      (!('color-theme' in localStorage) &&
+       window.matchMedia('(prefers-color-scheme: dark)').matches);
+  setTheme(isDarkMode);
+  themeToggleBtn.addEventListener(
+      'click', () => setTheme(!htmlEl.classList.contains('dark')));
+
+  function updateScale() {
+    const baseWidth = 1280;
+    const baseHeight = 720;
+    const slideshowWrapper = document.getElementById('slideshow-wrapper');
+    const slideshowHolder = document.getElementById('slideshow-holder');
+
+    // Subtract padding to get the actual content area dimensions.
+    const holderStyle = getComputedStyle(slideshowHolder);
+    const paddingX = parseFloat(holderStyle.paddingLeft) +
+        parseFloat(holderStyle.paddingRight);
+    const paddingY = parseFloat(holderStyle.paddingTop) +
+        parseFloat(holderStyle.paddingBottom);
+    const availableWidth = slideshowHolder.clientWidth - paddingX;
+    const availableHeight = slideshowHolder.clientHeight - paddingY;
+
+    // Calculate the scale ratio based on both width and height.
+    const scaleX = availableWidth / baseWidth;
+    const scaleY = availableHeight / baseHeight;
+
+    // Use the smaller of the two ratios to ensure it fits.
+    const finalScale = Math.min(scaleX, scaleY);
+
+    // CSS zoom scales both visual appearance and layout box size,
+    // unlike transform:scale() which only affects visual rendering.
+    slideshowWrapper.style.zoom = finalScale;
+  }
+
+  updateUi();
+  updateScale();
+  window.addEventListener('resize', updateScale);
+}
+
+document.addEventListener('DOMContentLoaded', async function() {
+  await Promise.all(
+      [updateImageSourcesUsingAlr(), updateBackgroundImagesUsingAlr()]);
+  initializeSlideshowUi();
+});
+</script></body></html>
